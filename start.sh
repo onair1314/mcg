@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# 一键启动 MCG 网站：  ./start.sh  [端口]
+# 一键启动 Rajan 网站：  ./start.sh  [端口]
 set -e
 cd "$(dirname "$0")"
 

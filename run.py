@@ -51,7 +51,7 @@ if __name__ == "__main__":
 
         url = f"http://{HOST}:{port}/"
         print("=" * 52)
-        print(f"  MCG 网站已启动 ->  {url}")
+        print(f"  Rajan 网站已启动 ->  {url}")
         print("  按 Ctrl+C 停止")
         print("=" * 52)
         try:

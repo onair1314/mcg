@@ -48,10 +48,6 @@ def create_app():
     def case_studies():
         return render_template("case_studies.html", cases=C.CASE_STUDIES)
 
-    @app.route("/our-team")
-    def our_team():
-        return render_template("team.html", team=C.TEAM)
-
     @app.route("/featured-insights")
     def featured_insights():
         return render_template("insights.html", insights=C.INSIGHTS)
@@ -62,10 +58,6 @@ def create_app():
         if not art:
             abort(404)
         return render_template("insight.html", art=art)
-
-    @app.route("/mcg-arabia")
-    def mcg_arabia():
-        return render_template("arabia.html")
 
     @app.route("/contact-us", methods=["GET", "POST"])
     def contact():

@@ -1,10 +1,10 @@
-# MCG — Maverick Consulting Group (website replica)
+# Rajan Strategic Advisory (website replica)
 
 A self-contained **Python (Flask)** rebuild of [mcg-asia.com](https://www.mcg-asia.com/).
 Backend and frontend both live inside this single Python project.
 
 > This is an independent homage/replica for learning purposes. Text content is
-> paraphrased from the public site; it is not affiliated with Maverick Consulting Group.
+> paraphrased from the public site; it is not affiliated with Rajan Strategic Advisory.
 
 ## Structure
 
@@ -24,7 +24,7 @@ mcg-asia/
     │   ├── case_studies.html
     │   ├── team.html
     │   ├── insights.html / insight.html
-    │   ├── arabia.html / contact.html / 404.html
+    │   ├── contact.html / 404.html
     └── static/
         ├── css/style.css
         └── js/main.js
@@ -50,7 +50,6 @@ Then open http://127.0.0.1:5055
 | `/case-studies` | Case studies |
 | `/our-team` | Team |
 | `/featured-insights` + `/featured-insights/<slug>` | Insights list + article |
-| `/mcg-arabia` | MCG Arabia |
 | `/contact-us` | Contact form (POST handled server-side) |
 
 ## Editing content

@@ -6,8 +6,8 @@ website, rebuilt as a self-contained Flask application.
 """
 
 SITE = {
-    "name": "Maverick Consulting Group",
-    "short": "MCG",
+    "name": "Rajan Strategic Advisory",
+    "short": "Rajan",
     "tagline": "Government Relations, Public Affairs & Business Diplomacy",
     "email": "contact@mcg-asia.com",
     "address": "Dusit Central Park Offices, 946 Rama IV Road, Silom, Bangkok, Thailand",
@@ -35,22 +35,20 @@ NAV = [
             {"label": "Our Expertise", "url": "/our-expertise"},
         ],
     },
-    {"label": "OUR TEAM", "url": "/our-team"},
-    {"label": "MCG ARABIA", "url": "/mcg-arabia"},
     {"label": "FEATURED INSIGHTS", "url": "/featured-insights"},
 ]
 
 HOME = {
     "hero_title": "Government Relations, Public Affairs & Business Diplomacy",
     "hero_intro": (
-        "Maverick Consulting Group (MCG) is a Bangkok-based strategic advisory firm "
+        "Rajan Strategic Advisory (Rajan) is a Bangkok-based strategic advisory firm "
         "specialising in government relations, public affairs and business diplomacy. "
         "We advise governments, investors and multinational companies on regulatory "
         "strategy, policy engagement and market entry across Thailand and international markets."
     ),
     "future_ready_title": "Are You Future-Ready?",
     "future_ready_body": (
-        "MCG goes beyond conventional public affairs and government relations consulting. "
+        "Rajan goes beyond conventional public affairs and government relations consulting. "
         "Drawing on local expertise and an international network of strategic partners, we "
         "help organisations understand political and regulatory environments, anticipate "
         "policy developments and navigate complex stakeholder relationships. Our approach "
@@ -63,11 +61,11 @@ HOME = {
         "sustainable growth."
     ),
     "services_intro": (
-        "At MCG, we understand that every business is unique. We leverage our consultants' "
+        "At Rajan, we understand that every business is unique. We leverage our consultants' "
         "diverse expertise to craft bespoke solutions that address your specific challenges."
     ),
     "expertise_intro": (
-        "Bridge the Gap. MCG delivers comprehensive solutions, resolving complex client "
+        "Bridge the Gap. Rajan delivers comprehensive solutions, resolving complex client "
         "challenges through expert consulting and strategic partnerships. Our experienced "
         "consultants provide in-depth analysis and tailored strategies for market entry, "
         "compliance, investment optimisation, public affairs, government relations, public "
@@ -92,7 +90,7 @@ SERVICES = [
             "navigating the intricacies of the political system, creating a levelled playing "
             "field, and raising the bar, while ensuring full transparency, business integrity, "
             "and good governance.",
-            "At MCG, we advise multinational conglomerates to lead their industries and startups "
+            "At Rajan, we advise multinational conglomerates to lead their industries and startups "
             "to design future-looking policies with strategic and impactful public affairs and "
             "government relations strategy that ensures all voices are heard and your objectives "
             "are achieved. Our proactive approach allows us to manage critical relationships with "
@@ -127,12 +125,12 @@ SERVICES = [
             "interests. Geopolitical tensions, regulatory intervention, government transitions "
             "and shifting economic priorities create risks and opportunities that extend beyond "
             "immediate political events.",
-            "Maverick Consulting Group (MCG) provides political risk advisory and strategic "
+            "Rajan Strategic Advisory (Rajan) provides political risk advisory and strategic "
             "intelligence to businesses, investors and institutions navigating complex "
             "international markets. Our analysis goes beyond political developments to examine the "
             "institutions, economic interests and regulatory frameworks shaping government decisions.",
             "By combining geopolitical analysis, political and economic intelligence, and "
-            "institutional understanding, MCG helps organisations anticipate risks, evaluate "
+            "institutional understanding, Rajan helps organisations anticipate risks, evaluate "
             "opportunities and make informed decisions in uncertain environments.",
         ],
         "scopes_title": "Explore Our Scope of Work",
@@ -166,7 +164,7 @@ SERVICES = [
             "strategies with the country's broader development policies, ensuring long-term "
             "sustainability and fostering positive relationships with host nations.",
             "Whether you seek to enter new markets, attract foreign investment, or build strategic "
-            "global alliances, MCG's business diplomacy experts provide the guidance and "
+            "global alliances, Rajan's business diplomacy experts provide the guidance and "
             "connections you need.",
         ],
         "scopes_title": "Explore some of Our Scopes of Work",
@@ -219,7 +217,7 @@ SERVICES = [
         "body": [
             "Thailand's Board of Investment (BOI) offers significant incentives to qualifying "
             "businesses, from tax holidays and import duty exemptions to relaxed foreign ownership "
-            "and streamlined work permits. MCG helps you understand eligibility, structure your "
+            "and streamlined work permits. Rajan helps you understand eligibility, structure your "
             "application, and secure the privileges that fit your business.",
             "From company registration to post-approval compliance, we provide end-to-end support "
             "so that your market entry is smooth, compliant and aligned with national development "
@@ -244,7 +242,7 @@ SERVICES = [
             "training, strategic partnerships, and public engagement campaigns."
         ),
         "body": [
-            "MCG understands the intricacies of public sector operations, the importance of "
+            "Rajan understands the intricacies of public sector operations, the importance of "
             "effective international relations, the need for impactful communication strategies, "
             "and real-world execution that resonates with all stakeholders.",
             "We provide strategic advisory and institutional support to governments, diplomatic "
@@ -287,7 +285,7 @@ TEAM = {
     ),
     "groups": [
         {
-            "title": "Meet the strategic minds behind MCG",
+            "title": "Meet the strategic minds behind Rajan",
             "members": [
                 ("Gift Kiranee Tammapiban-udom", "Partner & Co-Founder", "A certified lawyer and partnership advisor and former legal officer in the Finance Minister's Fiscal Policy Office. Gift supports Thai and international clients to navigate government processes and has led regulatory changes to improve ease of doing business across F&B, automotive, biotech and agriculture."),
                 ("Ben Raiwin Kiatkwankul", "Partner & Co-Founder", "Former political analyst at the EU Delegation in Thailand, Ben brings international perspective combined with local insights, helping businesses overcome a challenging socio-political landscape. He is experienced in intelligence gathering and political campaigns that drive positive policy change."),
@@ -333,7 +331,7 @@ INSIGHTS = [
             "differ sharply in their institutional weight. Distinguishing between a non-binding "
             "framework, host-country reflections, a concrete loan agreement, and a ministerial "
             "conversation is essential to understanding what was actually achieved.",
-            "In this briefing, MCG sorts the meeting's deliverables by institutional force, "
+            "In this briefing, Rajan sorts the meeting's deliverables by institutional force, "
             "assessing which commitments are likely to shape policy and which are primarily "
             "signalling. We examine the implications for Thailand's reform agenda and for "
             "investors monitoring the country's economic trajectory.",
@@ -371,8 +369,6 @@ CASE_STUDIES = [
 ]
 
 PARTNERS = [
-    "MCG Arabia / Maxwell Stamp KSA",
     "GP Consulting",
     "Enterprise Thailand",
-    "Maverick Digital Solutions (MDS)",
 ]

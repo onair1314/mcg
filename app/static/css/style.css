@@ -312,3 +312,6 @@ img{max-width:100%}
   .hero-inner{padding:84px 24px}
   .footer-bottom{flex-direction:column;gap:10px}
 }
+
+/* Contact page: single centered form (left info column removed) */
+.contact-single{max-width:640px;margin:0 auto}

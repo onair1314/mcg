@@ -1,11 +1,11 @@
 {% extends "base.html" %}
-{% block title %}Public Affairs & Government Relations Consultancy Thailand | {{ site.short }}{% endblock %}
+{% block title %}Public Affairs & Government Relations Consultancy Singapore | {{ site.short }}{% endblock %}
 
 {% block content %}
 <section class="hero">
   <div class="hero-bg"></div>
   <div class="hero-inner">
-    <p class="eyebrow">Bangkok · Southeast Asia · Global</p>
+    <p class="eyebrow">Singapore · Southeast Asia · Global</p>
     <h1 class="hero-title">{{ home.hero_title }}</h1>
     <p class="hero-intro">{{ home.hero_intro }}</p>
     <div class="hero-actions">
@@ -22,21 +22,6 @@
   </div>
 </section>
 
-<section class="section news-updates">
-  <div class="container">
-    <h2 class="section-kicker">News Updates</h2>
-    <div class="news-grid">
-      {% for post in insights %}
-      <article class="news-card">
-        <div class="news-date">{{ post.date }}</div>
-        <h3 class="news-title">{{ post.title }}</h3>
-        <p class="news-summary">{{ post.summary }}</p>
-        <a class="read-more" href="/featured-insights/{{ post.slug }}">Read more &rarr;</a>
-      </article>
-      {% endfor %}
-    </div>
-  </div>
-</section>
 
 <section class="section services-section">
   <div class="container">
@@ -88,7 +73,7 @@
 
 <section class="section partners-section">
   <div class="container">
-    <h2 class="section-title center">Rajan: Integrated Global Network</h2>
+    <h2 class="section-title center">Rajaratnam Advisory: Integrated Global Network</h2>
     <p class="section-sub center">Visionary global strategies meet local insights. Seamless services beyond borders.</p>
     <div class="partner-row">
       {% for p in partners %}

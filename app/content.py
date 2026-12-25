@@ -6,11 +6,11 @@ website, rebuilt as a self-contained Flask application.
 """
 
 SITE = {
-    "name": "Rajan Strategic Advisory",
-    "short": "Rajan",
+    "name": "Rajaratnam Advisory",
+    "short": "Rajaratnam Advisory",
     "tagline": "Government Relations, Public Affairs & Business Diplomacy",
     "email": "contact@mcg-asia.com",
-    "address": "Dusit Central Park Offices, 946 Rama IV Road, Silom, Bangkok, Thailand",
+    "address": "",
     "year": 2026,
 }
 
@@ -35,20 +35,19 @@ NAV = [
             {"label": "Our Expertise", "url": "/our-expertise"},
         ],
     },
-    {"label": "FEATURED INSIGHTS", "url": "/featured-insights"},
 ]
 
 HOME = {
     "hero_title": "Government Relations, Public Affairs & Business Diplomacy",
     "hero_intro": (
-        "Rajan Strategic Advisory (Rajan) is a Bangkok-based strategic advisory firm "
+        "Rajaratnam Advisory is a Singapore-based strategic advisory firm "
         "specialising in government relations, public affairs and business diplomacy. "
         "We advise governments, investors and multinational companies on regulatory "
-        "strategy, policy engagement and market entry across Thailand and international markets."
+        "strategy, policy engagement and market entry across Singapore and international markets."
     ),
     "future_ready_title": "Are You Future-Ready?",
     "future_ready_body": (
-        "Rajan goes beyond conventional public affairs and government relations consulting. "
+        "Rajaratnam Advisory goes beyond conventional public affairs and government relations consulting. "
         "Drawing on local expertise and an international network of strategic partners, we "
         "help organisations understand political and regulatory environments, anticipate "
         "policy developments and navigate complex stakeholder relationships. Our approach "
@@ -61,15 +60,15 @@ HOME = {
         "sustainable growth."
     ),
     "services_intro": (
-        "At Rajan, we understand that every business is unique. We leverage our consultants' "
+        "At Rajaratnam Advisory, we understand that every business is unique. We leverage our consultants' "
         "diverse expertise to craft bespoke solutions that address your specific challenges."
     ),
     "expertise_intro": (
-        "Bridge the Gap. Rajan delivers comprehensive solutions, resolving complex client "
+        "Bridge the Gap. Rajaratnam Advisory delivers comprehensive solutions, resolving complex client "
         "challenges through expert consulting and strategic partnerships. Our experienced "
         "consultants provide in-depth analysis and tailored strategies for market entry, "
         "compliance, investment optimisation, public affairs, government relations, public "
-        "policy, and advocacy campaigns in Thailand."
+        "policy, and advocacy campaigns in Singapore."
     ),
 }
 
@@ -90,7 +89,7 @@ SERVICES = [
             "navigating the intricacies of the political system, creating a levelled playing "
             "field, and raising the bar, while ensuring full transparency, business integrity, "
             "and good governance.",
-            "At Rajan, we advise multinational conglomerates to lead their industries and startups "
+            "At Rajaratnam Advisory, we advise multinational conglomerates to lead their industries and startups "
             "to design future-looking policies with strategic and impactful public affairs and "
             "government relations strategy that ensures all voices are heard and your objectives "
             "are achieved. Our proactive approach allows us to manage critical relationships with "
@@ -125,12 +124,12 @@ SERVICES = [
             "interests. Geopolitical tensions, regulatory intervention, government transitions "
             "and shifting economic priorities create risks and opportunities that extend beyond "
             "immediate political events.",
-            "Rajan Strategic Advisory (Rajan) provides political risk advisory and strategic "
+            "Rajaratnam Advisory provides political risk advisory and strategic "
             "intelligence to businesses, investors and institutions navigating complex "
             "international markets. Our analysis goes beyond political developments to examine the "
             "institutions, economic interests and regulatory frameworks shaping government decisions.",
             "By combining geopolitical analysis, political and economic intelligence, and "
-            "institutional understanding, Rajan helps organisations anticipate risks, evaluate "
+            "institutional understanding, Rajaratnam Advisory helps organisations anticipate risks, evaluate "
             "opportunities and make informed decisions in uncertain environments.",
         ],
         "scopes_title": "Explore Our Scope of Work",
@@ -164,7 +163,7 @@ SERVICES = [
             "strategies with the country's broader development policies, ensuring long-term "
             "sustainability and fostering positive relationships with host nations.",
             "Whether you seek to enter new markets, attract foreign investment, or build strategic "
-            "global alliances, Rajan's business diplomacy experts provide the guidance and "
+            "global alliances, Rajaratnam Advisory's business diplomacy experts provide the guidance and "
             "connections you need.",
         ],
         "scopes_title": "Explore some of Our Scopes of Work",
@@ -212,12 +211,12 @@ SERVICES = [
         "tagline": "Set up, scale up, and unlock government incentives.",
         "lead": (
             "We guide investors through BOI promotion, company incorporation and licensing so you "
-            "can establish and grow your business in Thailand with confidence."
+            "can establish and grow your business in Singapore with confidence."
         ),
         "body": [
-            "Thailand's Board of Investment (BOI) offers significant incentives to qualifying "
+            "Singapore's Economic Development Board (EDB) offers significant incentives to qualifying "
             "businesses, from tax holidays and import duty exemptions to relaxed foreign ownership "
-            "and streamlined work permits. Rajan helps you understand eligibility, structure your "
+            "and streamlined work permits. Rajaratnam Advisory helps you understand eligibility, structure your "
             "application, and secure the privileges that fit your business.",
             "From company registration to post-approval compliance, we provide end-to-end support "
             "so that your market entry is smooth, compliant and aligned with national development "
@@ -225,7 +224,7 @@ SERVICES = [
         ],
         "scopes_title": "Frequently Asked Questions",
         "scopes": [
-            ("Can a BOI-promoted company own land in Thailand?", "A BOI-promoted company may be permitted to own land for carrying out the approved business activity, subject to size limitations, location requirements, and specific BOI approval. Land ownership is not automatic."),
+            ("Can a BOI-promoted company own land in Singapore?", "A BOI-promoted company may be permitted to own land for carrying out the approved business activity, subject to size limitations, location requirements, and specific BOI approval. Land ownership is not automatic."),
             ("Does BOI promotion allow 100% foreign ownership?", "In certain approved cases, BOI promotion may permit 100 percent foreign ownership of a company, notwithstanding restrictions under general foreign business regulations. This depends on the approved business activity and conditions imposed by the BOI."),
             ("Does BOI promotion facilitate work permits and visas?", "BOI promotion streamlines the process of obtaining work permits and visas for foreign employees and specialists through the One Stop Service Center, subject to approved positions and conditions."),
             ("What tax incentives are available?", "Eligible activities may enjoy corporate income tax exemptions, import duty exemptions on machinery and raw materials, and other non-tax privileges depending on the activity and location."),
@@ -242,7 +241,7 @@ SERVICES = [
             "training, strategic partnerships, and public engagement campaigns."
         ),
         "body": [
-            "Rajan understands the intricacies of public sector operations, the importance of "
+            "Rajaratnam Advisory understands the intricacies of public sector operations, the importance of "
             "effective international relations, the need for impactful communication strategies, "
             "and real-world execution that resonates with all stakeholders.",
             "We provide strategic advisory and institutional support to governments, diplomatic "
@@ -265,14 +264,14 @@ SERVICES = [
 
 # Expertise sectors shown on home + /our-expertise
 EXPERTISE = [
-    ("Automotive & Manufacturing", "Heavy industry remains a driving force of national economic growth. With skilled labour and attractive government promotion packages, Thailand is a favourable destination to build a regional manufacturing hub. Eligible investors enjoy privileges ranging from CIT and import-duty exemptions to land ownership, with green and electric vehicles a particular government priority."),
+    ("Advanced Manufacturing & Mobility", "Advanced manufacturing remains a pillar of Singapore's economy. With a highly skilled workforce, strong rule of law and attractive EDB incentives, Singapore is a preferred base for regional and global manufacturing headquarters. Investors benefit from tax incentives, grants and a deeply integrated supply-chain ecosystem, with electromobility, precision engineering and sustainable manufacturing key government priorities."),
     ("Corporate Social Responsibility", "CSR can be far more than a one-off activity. We help companies design strategic CSR programmes that benefit communities while strengthening reputation, stakeholder relationships and long-term licence to operate."),
     ("Digital Entertainment & E-sports", "We help clients navigate digital distribution platforms, adapt to evolving trends, foster audience engagement, and drive growth and innovation in digital entertainment, including the dynamic world of e-sports."),
     ("Environmental, Social & Governance (ESG)", "Strong ESG reporting demonstrates your commitment to sustainability and ethical business practices and opens doors to new global opportunities. Our ESG advisory helps you navigate this evolving landscape, mitigate risk and showcase your positive impact."),
-    ("FMCG & Agriculture", "Premium, luxury and customised products for urban lifestyles have seen steady growth. The government promotes value-added products and smart farming to strengthen the Thai agricultural industry and support rural development."),
-    ("Healthcare", "Thailand's universal health coverage is studied globally. With over 1,000 hospitals and many JCI-certified private providers, the country attracts over a million medical tourists annually for world-class, affordable treatment under rigorous quality regulation."),
-    ("Infrastructure & Public Utilities", "Infrastructure and public utilities are fundamental to Thailand 4.0. Highways, railways, sea ports, airports, power, water and connectivity projects regularly invite public-private partnerships and foreign investment."),
-    ("Technology, Digital & Startups", "Innovation, digital technology and startups are rising stars of the economy. The government is laying digital-age infrastructure and subsidising advanced-technology investment, supporting the transformation of traditional businesses for the digital future."),
+    ("FMCG & Agri-Food", "Premium, sustainable and lifestyle-oriented products continue to see steady demand among Singapore's affluent urban consumers. Under the \"30 by 30\" goal, the government backs agri-tech, urban farming and food innovation to strengthen food security and build a resilient agri-food sector."),
+    ("Healthcare & Life Sciences", "Singapore is a leading Asian hub for healthcare and life sciences, home to world-class hospitals, JCI-accredited providers and the Biopolis research cluster. Backed by rigorous regulation and strong IP protection, it attracts global pharmaceutical, medtech and biotech investment and serves as a regional base for clinical and R&D operations."),
+    ("Infrastructure & Public Utilities", "World-class infrastructure underpins Singapore's Smart Nation agenda. Its port, Changi Airport, rail network, power, water (including NEWater) and digital connectivity are globally benchmarked, with ongoing projects regularly inviting public-private partnerships and foreign investment."),
+    ("Technology, Digital & Startups", "Innovation, digital technology and startups are at the heart of Singapore's economy. Through the Smart Nation agenda and agencies such as EDB and Enterprise Singapore, the government funds advanced-technology investment and digital transformation, making Singapore a leading regional hub for fintech, deep tech and venture capital."),
 ]
 
 # Team members grouped by section
@@ -285,7 +284,7 @@ TEAM = {
     ),
     "groups": [
         {
-            "title": "Meet the strategic minds behind Rajan",
+            "title": "Meet the strategic minds behind Rajaratnam Advisory",
             "members": [
                 ("Gift Kiranee Tammapiban-udom", "Partner & Co-Founder", "A certified lawyer and partnership advisor and former legal officer in the Finance Minister's Fiscal Policy Office. Gift supports Thai and international clients to navigate government processes and has led regulatory changes to improve ease of doing business across F&B, automotive, biotech and agriculture."),
                 ("Ben Raiwin Kiatkwankul", "Partner & Co-Founder", "Former political analyst at the EU Delegation in Thailand, Ben brings international perspective combined with local insights, helping businesses overcome a challenging socio-political landscape. He is experienced in intelligence gathering and political campaigns that drive positive policy change."),
@@ -331,7 +330,7 @@ INSIGHTS = [
             "differ sharply in their institutional weight. Distinguishing between a non-binding "
             "framework, host-country reflections, a concrete loan agreement, and a ministerial "
             "conversation is essential to understanding what was actually achieved.",
-            "In this briefing, Rajan sorts the meeting's deliverables by institutional force, "
+            "In this briefing, Rajaratnam Advisory sorts the meeting's deliverables by institutional force, "
             "assessing which commitments are likely to shape policy and which are primarily "
             "signalling. We examine the implications for Thailand's reform agenda and for "
             "investors monitoring the country's economic trajectory.",

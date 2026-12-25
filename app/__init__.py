@@ -9,7 +9,6 @@ def create_app():
     app.config["SECRET_KEY"] = "mcg-replica-dev-key"
 
     services_by_slug = {s["slug"]: s for s in C.SERVICES}
-    insights_by_slug = {i["slug"]: i for i in C.INSIGHTS}
 
     # Make common data available to every template.
     @app.context_processor
@@ -26,7 +25,6 @@ def create_app():
             "home.html",
             home=C.HOME,
             services=C.SERVICES,
-            insights=C.INSIGHTS,
             expertise=C.EXPERTISE,
             partners=C.PARTNERS,
         )
@@ -47,17 +45,6 @@ def create_app():
     @app.route("/case-studies")
     def case_studies():
         return render_template("case_studies.html", cases=C.CASE_STUDIES)
-
-    @app.route("/featured-insights")
-    def featured_insights():
-        return render_template("insights.html", insights=C.INSIGHTS)
-
-    @app.route("/featured-insights/<slug>")
-    def insight(slug):
-        art = insights_by_slug.get(slug)
-        if not art:
-            abort(404)
-        return render_template("insight.html", art=art)
 
     @app.route("/contact-us", methods=["GET", "POST"])
     def contact():
